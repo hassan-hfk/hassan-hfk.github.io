@@ -411,42 +411,84 @@ footer a:hover{color:var(--text)}
           <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/exercise-form-scoring" target="_blank" rel="noopener">Code<svg><use href="#i-arrow"/></svg></a><span class="role-note">Freelance</span></div>
         </div>
       </article>
+
+      <article class="card reveal">
+        <div class="thumb"><img src="assets/img/food.jpg" alt="Grid of buffet dish images from the knowledge base" loading="lazy"><span class="tagline">retrieval · foundation models</span></div>
+        <div class="card-body">
+          <h3>Zero-training food recognition</h3>
+          <p class="desc">Identifies buffet dishes from a camera photo without training a model: a licence-tracked, web-built knowledge base embedded with DINOv3 and matched by cosine similarity, compared against SigLIP 2 text prompts, fusion and pseudo-label bootstrapping.</p>
+          <div class="metrics"><div class="metric"><b>34→61%</b><span>dish top-1 after cleaning the knowledge base</span></div><div class="metric"><b>67% / 90%</b><span>dish / category top-1, SigLIP 2</span></div></div>
+          <div class="chips"><span class="chip">DINOv3</span><span class="chip">SigLIP 2</span><span class="chip">retrieval</span><span class="chip">no training</span></div>
+          <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/food-kb-retrieval-dinov3-siglip2" target="_blank" rel="noopener">Code &amp; results<svg><use href="#i-arrow"/></svg></a><span class="role-note">DPI Systems</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><img src="assets/img/player-id.jpg" alt="Broadcast football frame showing player identity tracking" loading="lazy"><span class="tagline">re-ID · tracklet linking</span></div>
+        <div class="card-body">
+          <h3>Football player-ID pipeline</h3>
+          <p class="desc">The identity layer of FORMA 3D: keeps one ID per player through contacts, camera cuts and occlusions, using PRTreID part-based re-ID inside BoT-SORT, a contact-first tracklet linker, team and role voting, and an optional local VLM check of doubtful IDs.</p>
+          <div class="metrics"><div class="metric"><b>0.456→0.614</b><span>player mAP50-95 after YOLO26l fine-tune</span></div></div>
+          <div class="chips"><span class="chip">YOLO26l</span><span class="chip">BoT-SORT</span><span class="chip">PRTreID</span><span class="chip">Qwen3-VL</span></div>
+          <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/football-player-id-pipeline" target="_blank" rel="noopener">Code<svg><use href="#i-arrow"/></svg></a><span class="role-note">Freelance</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><img src="assets/img/tray.jpg" alt="Bar charts of tray re-identification precision in production" loading="lazy"><span class="tagline">re-ID · production</span></div>
+        <div class="card-body">
+          <h3>Tray re-identification for kitchen-return pairing</h3>
+          <p class="desc">Matches a tray coming back to the kitchen with the one that left hours earlier, using DINOv3 embeddings plus weight, time and operator-fallback constraints, replayed on real production events.</p>
+          <div class="metrics"><div class="metric"><b>59.7→91.9%</b><span>auto-pair precision with a confidence gate</span></div></div>
+          <div class="chips"><span class="chip">DINOv3</span><span class="chip">pandas</span><span class="chip">replay lab</span></div>
+          <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/tray-reid-pairing" target="_blank" rel="noopener">Code &amp; results<svg><use href="#i-arrow"/></svg></a><span class="role-note">Project lead · DPI Systems</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><img src="assets/img/symnet.jpg" alt="Chart comparing SymNet and HOG accuracy on symbol recognition" loading="lazy"><span class="tagline">metric learning · open-set</span></div>
+        <div class="card-body">
+          <h3>SymNet: open-set symbol recognition</h3>
+          <p class="desc">A 4.4M-parameter CosFace embedding with a growable knowledge base. It classifies engineering-drawing symbols, answers "unknown" for symbols it has never seen, and learns a new class from a single example without retraining.</p>
+          <div class="metrics"><div class="metric"><b>99.0%</b><span>accuracy on drawings from other plants</span></div><div class="metric"><b>93.7%</b><span>tuned HOG baseline</span></div></div>
+          <div class="chips"><span class="chip">PyTorch</span><span class="chip">CosFace</span><span class="chip">few-shot</span></div>
+          <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/pnid-symnet-open-set-symbols" target="_blank" rel="noopener">Code &amp; results<svg><use href="#i-arrow"/></svg></a><span class="role-note">Project lead · DPI Systems</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><img src="assets/img/pipe.jpg" alt="Pipe-graph extraction steps on a P&amp;ID drawing" loading="lazy"><span class="tagline">classical CV · graphs</span></div>
+        <div class="card-body">
+          <h3>P&amp;ID pipe-graph extraction</h3>
+          <p class="desc">Turns a raster piping diagram into a graph of pipe ends, corners and junctions, then a symbol-to-symbol connectivity graph exported as DEXPI 2.0.1 XML. CPU only, no training data.</p>
+          <div class="metrics"><div class="metric"><b>92.7</b><span>point F1 on held-out PID2Graph</span></div><div class="metric"><b>78.9 vs 62.8</b><span>vs best open-source tool, real drawings</span></div></div>
+          <div class="chips"><span class="chip">OpenCV</span><span class="chip">scikit-image</span><span class="chip">NetworkX</span><span class="chip">DEXPI</span></div>
+          <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/pnid-pipe-graph-extraction" target="_blank" rel="noopener">Code &amp; results<svg><use href="#i-arrow"/></svg></a><span class="role-note">Project lead · DPI Systems</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="thumb"><img src="assets/img/wildguard.jpg" alt="Wild-Guard mobile app screens with a wildlife alert" loading="lazy"><span class="tagline">edge AI · deployed</span></div>
+        <div class="card-body">
+          <h3>Wild-Guard: wildlife detection by sight and sound</h3>
+          <p class="desc">A Raspberry Pi 5 watches with a custom YOLOv8 (NCNN) detector and listens with a YAMNet audio classifier, then pushes alerts through Firebase to a Flutter app. Running in a forest in Pakistan.</p>
+          <div class="metrics"><div class="metric"><b>Deployed</b><span>in a forest in Pakistan</span></div><div class="metric"><b>Vision + audio</b><span>YOLOv8 NCNN + YAMNet</span></div></div>
+          <div class="chips"><span class="chip">Raspberry Pi 5</span><span class="chip">NCNN</span><span class="chip">YAMNet</span><span class="chip">Firebase</span><span class="chip">Flutter</span></div>
+          <div class="card-foot"><a class="link" href="https://github.com/hassan-hfk/Wild-Guard" target="_blank" rel="noopener">Code<svg><use href="#i-arrow"/></svg></a><span class="role-note">Freelance</span></div>
+        </div>
+      </article>
     </div>
 
     <div class="more reveal">
       <div class="more-head">// more computer vision &amp; AI</div>
-      <a class="row" href="https://github.com/hassan-hfk/Wild-Guard" target="_blank" rel="noopener">
-        <h4>Wild-Guard<small>edge AI · audio + vision</small></h4>
-        <p>Wildlife alerts on a Raspberry Pi 5 from a custom YOLOv8 (NCNN) camera detector and YAMNet audio classification, with a Flutter app.</p>
-        <span class="res">deployed in a forest in Pakistan</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
       <a class="row" href="https://github.com/hassan-hfk/pond-project" target="_blank" rel="noopener">
         <h4>Pond Guard<small>edge AI · detection</small></h4>
         <p>Detects herons and other predators entering a marked zone around a fish pond, with dwell-time rules, clip recording and a GPIO deterrent.</p>
         <span class="res">deployed at multiple pond sites</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
-      <a class="row" href="https://github.com/hassan-hfk/pnid-symnet-open-set-symbols" target="_blank" rel="noopener">
-        <h4>SymNet: open-set symbol recognition<small>metric learning</small></h4>
-        <p>CosFace embeddings with a growable knowledge base that answers "unknown" and learns a new class from one example.</p>
-        <span class="res">99.0% vs 93.7% HOG</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
-      <a class="row" href="https://github.com/hassan-hfk/pnid-pipe-graph-extraction" target="_blank" rel="noopener">
-        <h4>P&amp;ID pipe-graph extraction<small>classical CV · graphs</small></h4>
-        <p>Raster drawing to a symbol-to-symbol connectivity graph, exported as DEXPI 2.0.1 XML. CPU only, no training data.</p>
-        <span class="res">point F1 92.7 · 78.9 vs 62.8 best OSS</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
       <a class="row" href="https://github.com/hassan-hfk/pnid-vlm-hybrid-writeup" target="_blank" rel="noopener">
         <h4>VLM-in-the-loop pipe extraction<small>VLM · hybrid</small></h4>
         <p>A vision-language model labels candidate IDs while code owns the geometry, so the model is never asked for coordinates.</p>
         <span class="res">F1 86.6 → 89.2</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
-      <a class="row" href="https://github.com/hassan-hfk/tray-reid-pairing" target="_blank" rel="noopener">
-        <h4>Tray re-identification<small>re-ID · production</small></h4>
-        <p>Matches returning trays to outgoing ones with DINOv3 embeddings plus weight and time constraints, replayed on production events.</p>
-        <span class="res">59.7% → 91.9% precision</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
-      <a class="row" href="https://github.com/hassan-hfk/food-kb-retrieval-dinov3-siglip2" target="_blank" rel="noopener">
-        <h4>Zero-training food recognition<small>retrieval · foundation models</small></h4>
-        <p>DINOv3 vs SigLIP 2 retrieval over a licence-tracked, web-built knowledge base, with no model training.</p>
-        <span class="res">dish top-1 67% · category 90%</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
-      <a class="row" href="https://github.com/hassan-hfk/football-player-id-pipeline" target="_blank" rel="noopener">
-        <h4>Football player-ID pipeline<small>re-ID · tracklet linking</small></h4>
-        <p>Keeps one ID per player through contacts, cuts and occlusions: PRTreID inside BoT-SORT, contact-first linking and an optional VLM check.</p>
-        <span class="res">YOLO26l mAP50-95 0.456 → 0.614</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span></a>
       <a class="row" href="https://github.com/hassan-hfk/SAM2-Video-Tracker" target="_blank" rel="noopener">
         <h4>SAM 2 video tracker<small>segmentation</small></h4>
         <p>Track any object from a box or text prompt with SAM 2 and GroundingDINO, then export masks and COCO annotations.</p>
